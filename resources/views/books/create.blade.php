@@ -8,7 +8,7 @@
 <body>
     <h1>Create new Post</h1>
 
-    <form action="/posts" method="post">
+    <form action="/books" method="post">
         @csrf
         <div>
             <label for="title">Virstraksts </label>
@@ -16,11 +16,22 @@
         </div>
         <div>
             <label for="author">Autors: </label>
-            <textarea name="content" id="content"></textarea>
+            <input type="text" name="author" id="author">
         </div>
+       
+        <div>
+            <label for="date">
+            <input name="date"type="date">
+
+        </div>  
+        <div>
+            <label for="desc">
+            <textarea name="desc"></textarea>
+        </div>  
         <div>
             <input type="submit" value="Izveidot!" />
         </div>
+        
     </form>
 
 </body>
